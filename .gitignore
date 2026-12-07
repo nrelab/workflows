@@ -1,6 +1,6 @@
 /target
 Cargo.lock
-workflows/src/generated_workflows/*
+workflows/src/specs.rs
 .idea
 build_ts/dist
 build_ts/node_modules/
