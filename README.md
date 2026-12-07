@@ -1,6 +1,6 @@
 # Cognix Workflows
 
-A collection of reusable shell-command workflows for [Cognix](https://cognix.dev),
+A collection of reusable shell-command workflows for [Cognix](https://cognix.khulnasoft.com),
 plus the tooling that packages them for Rust and TypeScript consumers.
 
 Workflows are defined as YAML files under [`specs/`](specs/), organized by
